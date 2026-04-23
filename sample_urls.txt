@@ -1,0 +1,20 @@
+# Sample URLs for batch scanning demo
+# Run: python main.py --batch data/sample_urls.txt
+
+# ── LEGITIMATE URLS ──
+https://www.google.com
+https://github.com/features/security
+https://stackoverflow.com/questions/tagged/cybersecurity
+https://www.wikipedia.org
+https://docs.python.org/3/library/urllib.html
+
+# ── PHISHING PATTERNS ──
+http://paypal-account-verify.tk/login?confirm=true
+http://192.168.1.105/amazon-security/login.php
+https://secure-apple-id.verify-now.xyz/credentials
+http://microsoft-support.verify-account.ml/reset
+http://bit.ly/3xKm9Pl
+http://paypal.account-suspended.ru/restore
+http://amazon-prime-verify.cf/billing/update
+http://chase-bank-secure-login.info/account
+http://netflix-billing.verify-card.top/payment
